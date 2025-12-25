@@ -1,0 +1,13 @@
+# Ignore build folders
+**/target/
+**/node_modules/
+
+# IDE files
+**/.idea/
+**/.vscode/
+**/.classpath
+**/.project
+**/.settings/
+
+# Logs
+**/*.log
